@@ -128,21 +128,17 @@ damit ich meinen Umzug flexibel anpassen kann.
 
 **Akzeptanzkriterien**
 1. Die Profilseite ist über das Profil-Icon oben rechts erreichbar.  
-
 2. Die Profilseite enthält zwei klar getrennte Bereiche:
-
    **2.1 Account**
    - Passwort ändern  
    - Sprache ändern  
    - Abmelden  
-
    **2.2 Mein Umzug**
    - Zielland  
    - Stadt  
    - Umzugsdatum  
    - Anzahl der Personen  
    - Alter der Personen  
-
 3. Alle Felder im Bereich **„Mein Umzug“** sind bearbeitbar.  
 4. Es gibt einen Button **„Speichern“**.  
 5. Nach Klick auf **„Speichern“** prüft die App, ob sich Änderungen auf die Checkliste auswirken.  
