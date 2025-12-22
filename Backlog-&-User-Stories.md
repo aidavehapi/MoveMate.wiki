@@ -2,7 +2,7 @@ Das folgende Product Backlog zeigt exemplarisch ausgewählte User Stories für d
 Die User Stories leiten sich aus den identifizierten Nutzerbedürfnissen ab und decken die zentralen Kernfunktionen der digitalen Umzugsassistenz ab.
 Zu jeder User Story sind Akzeptanzkriterien definiert.
 
-**US 01 - Onboarding**
+## **US 01 - Onboarding**
 Beschreibung:
 Als Nutzer*in möchte ich einen klar geführten Onboarding-Prozess durchlaufen, damit MoveMate meinen individuellen Umzug versteht und automatisch eine passende Checkliste erzeugen kann.
 
@@ -28,7 +28,7 @@ Nutzer*innen können alle Onboarding-Daten später über die Profil-/Einstellung
 
 Issue: https://github.com/aidavehapi/MoveMate/issues/1
 
-**US 02 - Login **
+## **US 02 - Login **
 Beschreibung:
 Als Nutzer*in
 möchte ich mich bequem und sicher in die MoveMate-App einloggen können,
@@ -51,7 +51,7 @@ Nutzer*in kann sich jederzeit aus der App ausloggen.
 
 Issue: https://github.com/aidavehapi/MoveMate/issues/2
 
-**US 03 - Registrierung **
+## **US 03 - Registrierung **
 Beschreibung:
 Als neuer Nutzerin
 möchte ich ein eigenes Konto für die MoveMate-App erstellen können,
