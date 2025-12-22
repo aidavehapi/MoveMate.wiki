@@ -3,7 +3,7 @@ MoveMate begleitet Menschen auf ihrem Weg in ein neues Zuhause, egal ob innerhal
 Statt sich durch Zettel, Mails und spontane To-Dos zu kämpfen, erhalten Nutzer klare Orientierung, Planungssicherheit und einen zentralen Überblick über alles Wichtige. Dadurch sparen sie Zeit, halten Fristen ein und vergessen keine essenziellen Aufgaben.
 MoveMate digitalisiert und vereinfacht den gesamten Umzugsprozess und passt sich regionalen Anforderungen an. Ziel ist es, Menschen beim Umzug zu entlasten und ihnen zu helfen, schneller anzukommen, sowohl organisatorisch als auch emotional.
 
-**# ## TARGET GROUP**
+**# TARGET GROUP**
 **Zielgruppe 1 – Paul Weber (27)**
 - Jung, dynamisch, berufstätig
 - Zieht von München nach Zürich wegen einer neuen Stelle in einem Tech-Unternehmen
