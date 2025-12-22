@@ -1,6 +1,9 @@
-Das folgende Product Backlog zeigt exemplarisch ausgewählte User Stories für das MVP von MoveMate.  
-Die User Stories leiten sich aus den identifizierten Nutzerbedürfnissen ab und decken die zentralen Kernfunktionen der digitalen Umzugsassistenz ab.  
-Zu jeder User Story sind Akzeptanzkriterien definiert.
+---
+
+**Hinweis zum Backlog-Stand**  
+Das vorliegende Product Backlog enthält alle zum aktuellen Zeitpunkt geplanten und priorisierten User Stories für das MVP von MoveMate.  
+Der Umfang entspricht dem definierten Projektstand und kann im weiteren Projektverlauf im Sinne eines agilen Vorgehens angepasst oder erweitert werden.
+
 
 ---
 
