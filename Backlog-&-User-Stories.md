@@ -185,3 +185,214 @@ damit ich meinen Umzug strukturiert planen und Aufgaben verwalten kann.
 10. Der Navigationspunkt **„Checkliste“** ist aktiv markiert.  
 
 **Issue:** https://github.com/aidavehapi/MoveMate/issues/6
+
+**## US 07 - App UI Aufbau**
+**Beschreibung**
+Als Nutzer*in 
+möchte ich, dass meine Umzugsassistenz app strukturiert und einfach zu bedienen ist,
+damit ich sehr schnell zurecht finde.
+
+**Akzeptanzkriterien**
+1. Das Design ist schlicht, hell und nicht überladen.
+2. Das App-Logo ist im oberen Bereich der App immer sichtbar („Sticky Header“), unabhängig davon, auf welcher Seite man sich befindet.
+3. Rechts oben befindet sich ein Profil-Icon (Männchen).
+  – Das Icon ist klickbar und führt direkt zu den Profil-Einstellungen.
+4. Am unteren Bildschirmrand gibt es eine Navigationsleiste. Sie enthält folgende Menüpunkte:
+    - Startseite
+    - Checkliste
+    - Termine
+    - Dokumente
+5. Das aktuell ausgewählte Menü ist farbig hervorgehoben (Icon + Beschriftung farbig).
+    - Nicht aktive Menüpunkte sind schwarz bzw. ausgegraut.
+
+Notiz:
+Jede der oben genannten App-Seiten (Startseite, Checkliste, Termine, Dokumente, Profil) wird in einer separaten User Story detailliert beschrieben.
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/7
+
+
+**## US 08 - Termine Seite**
+**Beschreibung:**  
+Als Nutzer*in möchte ich auf der Termine-Seite alle meine Umzugstermine übersichtlich als Karten sehen,  
+damit ich auf einen Blick erkenne, welche Termine als Nächstes anstehen.
+
+**Akzeptanzkriterien:**
+
+1. Die Termine-Seite ist über den Navigationspunkt „Termine“ in der unteren Leiste erreichbar.
+
+2. Alle Termine werden als einzelne Karten dargestellt.
+
+3. Jede Termin-Karte enthält:
+   - einen Titel
+   - ein Datum
+   - eine Uhrzeit
+   - Ein Ort
+
+4. Die Termine werden automatisch nach Datum sortiert:
+   - der nächste anstehende Termin wird immer ganz oben angezeigt
+   - weitere Termine folgen chronologisch
+
+5. Neue Termine erscheinen sofort in der Liste und werden korrekt einsortiert.
+
+6. Gelöschte Termine werden sofort aus der Liste entfernt.
+
+7. Wenn keine Termine vorhanden sind, wird ein Hinweistext angezeigt
+   (z. B. „Noch keine Termine vorhanden“).
+
+8. Die Termine-Seite ist scrollbar, wenn viele Termine existieren.
+
+9. Der Navigationspunkt „Termine“ ist aktiv hervorgehoben:
+   - Icon und Text sind farbig
+   - andere Tabs sind grau/schwarz
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/8
+
+
+## **US 09 - Dokumente Seite**
+**Beschreibung**  
+Als Nutzer*in  
+möchte ich wichtige Dokumente zu meinem Umzug hochladen, ansehen und verwalten können,  
+damit ich alle relevanten Unterlagen zentral an einem Ort gespeichert habe.
+
+**Akzeptanzkriterien**
+1. Auf der Dokumenten-Seite gibt es einen Button **„Hochladen“**.  
+2. Beim Klick auf **„Hochladen“** öffnet sich der native Dateiauswahldialog des Geräts.  
+3. Hochgeladene Dokumente werden untereinander in Kartenform angezeigt.  
+4. Wenn viele Dokumente vorhanden sind, ist die Liste scrollbar.  
+5. Jede Dokumenten-Card enthält:
+   - einen Herunterladeb-Icon zum Herunterladen des Dokuments
+   - ein Papierkorb-Icon zum Löschen des Dokuments  
+6. Beim Klick auf das Papierkorb-Icon wird das Dokument gelöscht.  
+7. Beim Klick auf das Herunterladen-Icon wird das Dokument lokal heruntergeladen.  
+8. Beim Klick auf eine Dokumenten-Card wird das Dokument in einem neuen Tab geöffnet.  
+9. Hochgeladene Dokumente bleiben gespeichert und sind bei erneutem Öffnen der Seite verfügbar. 
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/9
+
+## **US 10 - KI-basierte Checklisten-Generierung**
+**Beschreibung:**  
+Als Nutzer*in
+möchte ich nach Abschluss des Onboardings oder nach späteren Änderungen meiner Umzugsdaten automatisch eine empfohlene Umzugscheckliste erhalten,  
+damit meine Aufgaben stets zu meiner aktuellen Umzugssituation passen.
+
+**Akzeptanzkriterien:**
+1. Nach Abschluss des Onboardings wird im Hintergrund automatisch eine Checkliste generiert.
+2. Die generierte Checkliste basiert auf den eingegebenen Daten:
+   - Zielland
+   - Zielstadt
+   - Umzugsdatum
+   - Anzahl der umziehenden Personen
+   - Alter der Personen
+3. Die generierte Checkliste enthält empfohlene Aufgaben, die für den jeweiligen Umzug relevant sind
+   (z. B. bei Umzug in die Schweiz: „Wohnsitz anmelden (Schweiz)“).
+3.1 Wenn die Umzugsdaten später im Profilbereich ("Mein Umzug") geändert werden,  
+    kann die Checkliste neu generiert werden, abhängig von der Nutzerentscheidung im Popup, welches in der Story US Profil Einstellungen definiert ist
+4. Die automatisch erzeugten Aufgaben erscheinen vollständig in der Checkliste-Seite:
+   - mit Checkbox  
+   - löschbar  
+   - editierbar  
+   - gleichberechtigt mit eigenen Aufgaben
+5. Nutzer*innen können generierte Aufgaben wie eigene Aufgaben bearbeiten:
+   - abhaken  
+   - löschen  
+   - neue Aufgaben hinzufügen
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/10
+
+
+## **US 11 - Mehrsprachigkeit**
+**Beschreibung:**  
+Als Nutzer*in 
+möchte ich in den Profil-Einstellungen die Sprache der App ändern können,  
+damit ich die MoveMate-App in einer für mich verständlichen Sprache nutzen kann.
+
+**Akzeptanzkriterien:**
+1. Die Sprachoption befindet sich im Bereich "Account" in den Profileinstellungen.
+2. Nutzer*in sieht ein Dropdown oder Auswahlmenü mit verfügbaren Sprachen (z. B. Deutsch, Englisch).
+3. Beim Auswählen einer Sprache passt sich die App-Sprache unmittelbar an.
+4. Textlabels, Buttons, Beschriftungen und Fehlermeldungen erscheinen automatisch in der gewählten Sprache.
+7. Die gewählte Sprache bleibt gespeichert, auch wenn die App neu geöffnet wird.
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/11
+
+## **US 12 - Automatische KI-Analyse des Umzugsdatums (Empfohlene Reihenfolge) **
+**Beschreibung:**  
+Als Nutzer*in möchte ich, dass die App mein Umzugsdatum analysiert und mir eine empfohlene Reihenfolge für meine Umzugsaufgaben vorschlägt,  
+damit ich weiß, welche Aufgaben ich zuerst erledigen sollte und nichts Wichtiges zu spät angehe.
+
+**Akzeptanzkriterien:**
+
+1. Die App analysiert das im Onboarding oder Profil hinterlegte Umzugsdatum.
+2. Auf Basis des Umzugsdatums erstellt die KI eine empfohlene Reihenfolge für relevante Aufgaben
+   (z. B. früh erledigen vs. kurz vor dem Umzug).
+3. Die empfohlene Reihenfolge wird als Hinweis oder Orientierung dargestellt
+   (z. B. durch Sortierung, Hervorhebung oder Text-Hinweise).
+4. Die Reihenfolge stellt **nur eine Empfehlung** dar und verändert keine Aufgaben automatisch.
+5.  Wenn sich das Umzugsdatum ändert, passt die KI ihre Empfehlungen entsprechend an.
+6.  Die empfohlene Reihenfolge unterstützt die bestehende Checkliste
+   und ersetzt keine manuell erstellten Aufgaben.
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/12
+
+## **US 13 - Notizen-Funktion innerhalb von Aufgaben**
+**Beschreibung:**  
+Als Nutzer*in
+möchte ich zu einzelnen Aufgaben in meiner Umzugscheckliste eine kurze Notiz hinzufügen oder bearbeiten können,  
+damit ich zusätzliche Informationen wie Hinweise oder Details direkt bei der Aufgabe speichern kann.
+
+**Akzeptanzkriterien:**
+1. Nutzer*in kann bei einer bestehenden Aufgabe ein Notizfeld öffnen und Text eingeben
+2. Notizen bestehen aus einfachem Freitext
+3. Eine Aufgabe zeigt nur dann ein Notiz-Icon an, wenn tatsächlich Text in der Notiz vorhanden ist.
+4. Wird die Notiz geleert, verschwindet das Notiz-Icon automatisch.
+5. Notizen werden gespeichert, sobald der Nutzer das Notizfeld verlässt (genauer UI-Flow wird später definiert).
+6. Notizen beeinflussen den Aufgabenstatus nicht:
+7. Jede Aufgabe kann genau **eine** Notiz enthalten.
+9. Alle gespeicherten Notizen bleiben persistent und sind beim erneuten Öffnen der App sichtbar.
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/13
+
+## **US 14 - KI-Vorschlag für einzelne Aufgaben in Checkliste Seite**
+**Beschreibung:**  
+Als Nutzer*in 
+möchte ich KI-basierte Vorschläge für relevante Umzugsaufgaben erhalten,  
+damit ich wichtige Aufgaben schneller erkenne und diese direkt in meine persönliche Checkliste übernehmen kann.
+
+**Akzeptanzkriterien:**
+1. Die KI-Vorschläge basieren auf den gespeicherten Umzugsdaten (z. B. Zielland, Stadt, Datum, Anzahl der Personen).
+2. Die KI generiert mehrere mögliche Aufgabenempfehlungen, die im UI als Karussell angezeigt werden
+   (UI-Verhalten ist in der Checklisten-Story definiert).
+3. Nutzer*innen können vorgeschlagene Aufgaben auswählen und in ihre persönliche Checkliste übernehmen.
+4. Übernommene Aufgaben erscheinen als neue Aufgaben in der Checkliste und werden dynamisch in die Fortschrittsanzeige einbezogen.
+5. Wenn eine übernommene KI-Aufgabe später gelöscht wird über X, wird der Vorschlag entsprechend zurückgesetzt
+   (UI-Verhalten ist in der Checklisten-Story beschrieben).
+6. KI-Vorschläge werden unabhängig von der initialen Checklisten-Generierung erzeugt und können jederzeit angezeigt oder durchblättert werden.
+7. Die KI-Vorschläge sind vollständig optional und verändern die Checkliste nur nach aktiver Auswahl durch den/die Nutzer*in.
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/14
+
+## **US 15 - Fortschrittsanzeige in %**
+**Beschreibung**:
+Als Nutzer*in 
+möchte ich auf der Startseite eine visuelle Fortschrittsanzeige sehen,  die sich dynamisch anpasst, wenn Aufgaben hinzugefügt, gelöscht oder als erledigt markiert werden,  
+damit ich jederzeit schnell erkennen kann, wie weit ich mit meinem Umzug bin.
+
+**Akzeptanzkriterien:**
+1. Auf der Startseite wird ein kreisförmiges Fortschrittsdiagramm angezeigt (farbiger Ring mit Prozentzahl).
+2. Der Fortschrittswert wird dynamisch berechnet nach folgender Formel:  
+   (Anzahl erledigter Aufgaben ÷ Gesamtanzahl der Aufgaben) × 100
+3. Der Prozentwert wird sichtbar im Inneren des Fortschrittskreises angezeigt.
+4. Der blaue Fortschrittsring passt sich automatisch an den berechneten Prozentwert an.
+5. Änderungen an Aufgaben beeinflussen den Fortschritt dynamisch:
+   - Wenn eine Aufgabe erledigt oder wieder „un-erledigt“ markiert wird,
+   - wenn eine neue Aufgabe hinzugefügt wird,
+   - oder wenn eine Aufgabe gelöscht wird:
+
+   → Der Fortschritt wird neu berechnet  
+   → Der farbige Ring aktualisiert sich entsprechend  
+   → Der Prozentwert passt sich automatisch an
+6. Der Fortschrittswert kann niemals über **100 %** oder unter **0 %** liegen.
+7. Wenn keine Aufgaben existieren, zeigt die Fortschrittsanzeige „0 %“ an.
+8. Anzeige ist nicht klickbar, dient nur zur viusellen Veraunschaulichung
+
+Issue: https://github.com/aidavehapi/MoveMate/issues/15
