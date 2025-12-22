@@ -148,12 +148,10 @@ damit ich meinen Umzug flexibel anpassen kann.
 5. Nach Klick auf **„Speichern“** prüft die App, ob sich Änderungen auf die Checkliste auswirken.  
 6. Falls Auswirkungen vorliegen, erscheint ein Popup mit folgendem Hinweis:
    - *„Es gibt neue empfohlene Aufgaben basierend auf Ihren aktualisierten Umzugsdaten. Wie möchten Sie fortfahren?“*  
-
 7. Das Popup bietet folgende Auswahloptionen:
    - Neue Aufgaben hinzufügen  
    - Alte Checkliste behalten  
    - Checkliste ersetzen  
-
 8. Nach erfolgreichem Speichern erscheint eine Bestätigungsmeldung:
    - z. B. *„Änderungen gespeichert.“*  
 9. Änderungen werden sofort wirksam und sind auf Startseite und Checkliste sichtbar.  
