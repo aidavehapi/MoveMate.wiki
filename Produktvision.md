@@ -37,5 +37,4 @@ Der besondere Wert entsteht durch die Kombination aus persönlicher Klarheit, in
 
 Der Rahmen ist klar definiert, doch die Ausgestaltung bleibt flexibel und orientiert sich an den Bedürfnissen der Nutzer. Lösungen entstehen dort, wo sie den größten Mehrwert schaffen.
 
-# **BUSINESS GOALS**
-- 
+[Vehapi.pdf](https://github.com/user-attachments/files/24299199/Vehapi.pdf)
