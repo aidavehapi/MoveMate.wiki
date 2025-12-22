@@ -315,7 +315,7 @@ damit ich die MoveMate-App in einer für mich verständlichen Sprache nutzen kan
 
 Issue: https://github.com/aidavehapi/MoveMate/issues/11
 
-## **US 12 - Automatische KI-Analyse des Umzugsdatums (Empfohlene Reihenfolge) **
+## **US 12 - Automatische KI-Analyse des Umzugsdatums (Empfohlene Reihenfolge)**
 **Beschreibung:**  
 Als Nutzer*in möchte ich, dass die App mein Umzugsdatum analysiert und mir eine empfohlene Reihenfolge für meine Umzugsaufgaben vorschlägt,  
 damit ich weiß, welche Aufgaben ich zuerst erledigen sollte und nichts Wichtiges zu spät angehe.
