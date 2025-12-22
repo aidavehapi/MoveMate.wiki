@@ -10,3 +10,76 @@ Review: Was wurde geliefert
 
 Retrospektive: Was lief gut / schlecht
 
+..
+# Sprint 1 – Inkrement 1
+
+## Sprintziel
+
+Ziel von Sprint 1 war es, eine lauffähige Grundversion der MoveMate-App als lokale Demo umzusetzen.  
+Der Fokus lag auf dem strukturellen Aufbau der Anwendung, der zentralen Navigation sowie den wichtigsten Kernfunktionen zur Organisation eines Umzugs.  
+Am Ende des Sprints sollte ein durchgängiger User Flow als funktionierendes Frontend auf dem Localhost demonstrierbar sein.
+
+---
+
+## Umgesetzte User Stories (Inkrement 1)
+
+In Inkrement 1 wurden folgende User Stories umgesetzt:
+
+- **US-04 – Startseite (Dashboard)**  
+- **US-06 – Checkliste**  
+- **US-07 – App UI Aufbau**  
+- **US-08 – Termine Seite**  
+- **US-09 – Dokumente Seite**  
+- **US-13 – Notizen-Funktion innerhalb von Aufgaben**  
+- **US-15 – Fortschrittsanzeige in %**
+
+### Begründung der Auswahl
+
+Die Auswahl der User Stories für Inkrement 1 erfolgte bewusst mit Fokus auf den Kernnutzen der Anwendung sowie eine früh nutzbare Gesamtstruktur:
+
+- **US-07 (App UI Aufbau)** bildet die strukturelle Grundlage der App und ermöglicht eine klare Navigation zwischen den zentralen Bereichen.
+- **US-04 (Startseite)** fungiert als zentraler Einstiegspunkt und bietet einen Überblick über Fortschritt, Termine und Checkliste.
+- **US-06 (Checkliste)** stellt den zentralen Mehrwert der Anwendung dar und ermöglicht eine strukturierte Umzugsplanung.
+- **US-15 (Fortschrittsanzeige)** visualisiert den Bearbeitungsstand der Aufgaben und erhöht Transparenz und Motivation.
+- **US-08 (Termine)** ergänzt die Aufgabenplanung um zeitliche Orientierung.
+- **US-09 (Dokumente)** ermöglicht die zentrale Verwaltung relevanter Umzugsunterlagen.
+- **US-13 (Notizen)** erlaubt eine individuelle Erweiterung einzelner Aufgaben und erhöht die Alltagstauglichkeit.
+
+Komplexere Funktionen wie vollständige KI-basierte Generierung oder Priorisierungslogiken wurden bewusst in spätere Inkremente verschoben, um zunächst eine stabile und nutzbare Basis zu schaffen.
+
+---
+
+## Review – Was wurde geliefert
+
+Am Ende von Sprint 1 wurde ein lauffähiges Demo der MoveMate-App geliefert, das lokal über einen Development-Server (Localhost) ausgeführt werden kann.
+
+Das Inkrement umfasst:
+
+- eine funktionierende App-Struktur mit Header und Bottom-Navigation  
+- eine umgesetzte Startseite mit dynamischer Fortschrittsanzeige  
+- eine interaktive Checklisten-Seite mit Aufgabenverwaltung  
+- eine prozentuale Fortschrittsberechnung basierend auf erledigten Aufgaben  
+- eine Termine-Seite mit kartenbasierter Darstellung  
+- eine Dokumente-Seite mit Upload-, Download- und Vorschaufunktion  
+- eine Notizen-Funktion zur Ergänzung einzelner Aufgaben  
+
+Das Demo erlaubt es, zentrale Nutzerinteraktionen realitätsnah auszuführen und den geplanten MVP-Funktionsumfang praktisch zu demonstrieren.
+
+---
+
+## Retrospektive
+
+### Was lief gut
+
+- Klarer Fokus auf Kernfunktionen und Nutzermehrwert  
+- Frühe Umsetzung einer lauffähigen App-Struktur  
+- Gute Übersetzbarkeit der User Stories in funktionierende Screens  
+- Bewusste Abgrenzung zwischen MVP-Funktionen und späteren Erweiterungen  
+
+### Was lief weniger gut / Verbesserungen
+
+- Der Aufwand für UI-Details und Interaktionslogik wurde teilweise unterschätzt  
+- Abhängigkeiten zwischen einzelnen User Stories (z. B. Checkliste und Fortschrittsanzeige) wurden erst im Verlauf vollständig sichtbar  
+- KI-Funktionen konnten in diesem Inkrement nur konzeptionell berücksichtigt werden und wurden bewusst verschoben  
+
+Die gewonnenen Erkenntnisse fließen in die Planung der folgenden Sprints ein.
