@@ -5,7 +5,6 @@ Die KI wurde nicht als autonomer Entscheider verwendet, sondern als Co-Creation-
 
 Die inhaltliche Verantwortung, Priorisierung sowie alle konzeptionellen und fachlichen Entscheidungen lagen durchgehend beim Menschen.
 
----
 
 ## Einsatzbereiche der KI
 
@@ -55,7 +54,6 @@ Durch die KI-Unterstützung konnte erheblich Zeit eingespart werden, während de
 Eine zentrale Herausforderung bestand darin, präzise und kontextreiche Prompts zu formulieren.  
 Nur durch klare Vorgaben – etwa zur Nutzung von Best Practices, modularer Architektur und Wiederverwendbarkeit – konnte die KI qualitativ hochwertigen Code liefern.
 
----
 
 ## Intensität des KI-Einsatzes
 
@@ -68,7 +66,6 @@ Der Einsatz der KI war unterstützend und iterativ, jedoch nicht dominierend:
 
 Die KI fungierte primär als Sparringspartner und Effizienzwerkzeug, nicht als steuernde Instanz.
 
----
 
 ## Was war hilfreich?
 
@@ -79,7 +76,6 @@ Die KI fungierte primär als Sparringspartner und Effizienzwerkzeug, nicht als s
 - Deutliche Senkung der Einstiegshürde in die technische Umsetzung
 - Zeitersparnis bei der initialen Projektanlage und Code-Strukturierung
 
----
 
 ## Was war problematisch?
 
@@ -89,7 +85,6 @@ Die KI fungierte primär als Sparringspartner und Effizienzwerkzeug, nicht als s
 - Die Qualität der Code-Ergebnisse hing stark von der Qualität der Prompts ab
 - Ohne klare Vorgaben bestand die Gefahr von nicht skalierbarem oder zu stark vereinfachtem Code
 
----
 
 ## Menschliche Entscheidungen
 
@@ -104,7 +99,6 @@ Bewusst menschlich getroffen wurden insbesondere:
 
 Die KI hatte keine Entscheidungs- oder Steuerungsfunktion, sondern unterstützte ausschließlich auf operativer Ebene.
 
----
 
 ## Reflexion der Grenzen von KI
 
@@ -118,7 +112,6 @@ Die Nutzung von KI zeigte klare Grenzen:
 
 KI kann Code generieren und Vorschläge machen, ersetzt jedoch keine konzeptionellen oder architektonischen Entscheidungen.
 
----
 
 ## Fazit
 
