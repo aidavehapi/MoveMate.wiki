@@ -83,3 +83,22 @@ Das Demo erlaubt es, zentrale Nutzerinteraktionen realitätsnah auszuführen und
 - KI-Funktionen konnten in diesem Inkrement nur konzeptionell berücksichtigt werden und wurden bewusst verschoben  
 
 Die gewonnenen Erkenntnisse fließen in die Planung der folgenden Sprints ein.
+---
+
+## Aufwand & Zeiteinsatz
+
+Für das Agile Co-Creation Projekt stand insgesamt ein Zeitbudget von **40 Stunden** zur Verfügung, aufgeteilt auf zwei Sprints.
+
+In **Sprint 1** wurden davon ca. **30 Stunden** investiert.  
+Der Fokus lag auf der konzeptionellen und technischen Basis des Produkts.
+
+Der Aufwand in Sprint 1 umfasste insbesondere:
+
+- Planung und Sprintvorbereitung  
+- Definition und Priorisierung der User Stories  
+- UI/UX-Konzeption und Screen-Design  
+- Umsetzung eines lauffähigen lokalen Demos (Frontend)  
+- Iterative Anpassungen auf Basis eigener Reviews  
+
+Die verbleibenden **10 Stunden** sind für **Sprint 2** vorgesehen und werden für Erweiterungen, Verfeinerungen sowie die Integration weiterer Funktionen (z. B. KI-gestützte Logiken) genutzt.
+
