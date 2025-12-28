@@ -1,5 +1,5 @@
 
-# Sprint 1 – Inkrement 1
+# Inkrement 1
 
 ## Sprintziel
 
