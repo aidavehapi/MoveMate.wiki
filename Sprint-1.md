@@ -7,7 +7,6 @@ Ziel von Sprint 1 war es, eine lauffähige Grundversion der MoveMate-App als lok
 Der Fokus lag auf dem strukturellen Aufbau der Anwendung, der zentralen Navigation sowie den wichtigsten Kernfunktionen zur Organisation eines Umzugs.  
 Am Ende des Sprints sollte ein durchgängiger User Flow als funktionierendes Frontend auf dem Localhost demonstrierbar sein.
 
----
 
 ## Umgesetzte User Stories (Inkrement 1)
 
@@ -35,7 +34,7 @@ Die Auswahl der User Stories für Inkrement 1 erfolgte bewusst mit Fokus auf den
 
 Komplexere Funktionen wie vollständige KI-basierte Generierung oder Priorisierungslogiken wurden bewusst in spätere Inkremente verschoben, um zunächst eine stabile und nutzbare Basis zu schaffen.
 
----
+
 
 ## Review – Was wurde geliefert
 
@@ -53,7 +52,7 @@ Das Inkrement umfasst:
 
 Das Demo erlaubt es, zentrale Nutzerinteraktionen realitätsnah auszuführen und den geplanten MVP-Funktionsumfang praktisch zu demonstrieren.
 
----
+
 ## Aufwand & Zeiteinsatz
 
 Für das Agile Co-Creation Projekt stand insgesamt ein Zeitbudget von **40 Stunden** zur Verfügung, aufgeteilt auf zwei Sprints.
@@ -71,7 +70,7 @@ Der Aufwand in Sprint 1 umfasste insbesondere:
 
 Die verbleibenden **10 Stunden** sind für **Sprint 2** vorgesehen und werden für Erweiterungen, Verfeinerungen sowie die Integration weiterer Funktionen (z. B. KI-gestützte Logiken) genutzt.
 
----
+
 
 ## Retrospektive
 
@@ -89,4 +88,3 @@ Die verbleibenden **10 Stunden** sind für **Sprint 2** vorgesehen und werden f�
 - KI-Funktionen konnten in diesem Inkrement nur konzeptionell berücksichtigt werden und wurden bewusst verschoben  
 
 Die gewonnenen Erkenntnisse fließen in die Planung der folgenden Sprints ein.
----
