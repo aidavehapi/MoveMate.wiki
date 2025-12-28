@@ -88,3 +88,13 @@ Die verbleibenden **10 Stunden** sind für **Sprint 2** vorgesehen und werden f�
 - KI-Funktionen konnten in diesem Inkrement nur konzeptionell berücksichtigt werden und wurden bewusst verschoben  
 
 Die gewonnenen Erkenntnisse fließen in die Planung der folgenden Sprints ein.
+
+### Feedback aus dem Review
+
+Im Rahmen der Vorstellung von Inkrement 1 wurde durch den Stakeholder folgendes Feedback gegeben:
+
+- Innerhalb von Aufgaben in der Checkliste sollten weiterführende Links (z. B. zu Behörden oder Informationsseiten) ergänzt werden können, um Nutzer bei der Erledigung von Aufgaben direkt zu unterstützen.
+- Abgehakte Aufgaben sollten visuell ans Ende der Checkliste verschoben werden, um den Fokus stärker auf noch offene Aufgaben zu legen.
+
+Das Feedback wurde als sinnvoll und nutzerzentriert bewertet und in das Product Backlog für die weitere Planung aufgenommen.
+
