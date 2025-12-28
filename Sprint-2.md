@@ -7,7 +7,6 @@ Der Fokus lag auf der Verbesserung der Übersichtlichkeit, der zeitlichen Orient
 
 Auf Basis des Feedbacks aus Sprint 1 sollten insbesondere Komfort-, Struktur- und Unterstützungsfunktionen ergänzt werden, ohne die bestehende App-Struktur grundlegend zu verändern.
 
----
 
 ## Umgesetzte User Stories (Inkrement 2)
 
@@ -31,7 +30,6 @@ Die Auswahl der User Stories für Inkrement 2 erfolgte gezielt auf Basis des Rev
 
 Der Fokus verschiebt sich damit bewusst von reinen Basisfunktionen hin zu unterstützenden und strukturierenden Mehrwertfunktionen.
 
----
 
 ## Review – Was wurde geliefert
 
@@ -47,7 +45,6 @@ Das Inkrement umfasst:
 
 Das Demo ist weiterhin lokal lauffähig und ermöglicht eine realitätsnahe Demonstration des erweiterten Funktionsumfangs.
 
----
 
 ## Aufwand & Zeiteinsatz
 
@@ -65,7 +62,6 @@ Der Aufwand in Sprint 2 umfasste insbesondere:
 
 Mit Abschluss von Sprint 2 wurde das geplante Zeitbudget vollständig ausgeschöpft.
 
----
 
 ## Retrospektive
 
