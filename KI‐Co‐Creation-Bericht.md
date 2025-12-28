@@ -1,4 +1,4 @@
-# KI-Co-Creation Bericht
+# Wie wurde KI verwendet im ACP Projekt
 
 Im Rahmen des Agile Co-Creation Projects wurde Künstliche Intelligenz (KI) gezielt als unterstützendes Werkzeug eingesetzt.  
 Die KI wurde nicht als autonomer Entscheider verwendet, sondern als Co-Creation-Partner zur Unterstützung bei Konzeption, Strukturierung, Ausformulierung und Umsetzung von Projektartefakten.
