@@ -98,3 +98,11 @@ Im Rahmen der Vorstellung von Inkrement 1 wurde durch den Stakeholder folgendes 
 
 Das Feedback wurde als sinnvoll und nutzerzentriert bewertet und in das Product Backlog (UserStory 16 & UserStory 17) für die weitere Planung aufgenommen.
 
+### Stand Inkrement 1
+
+<img width="1439" height="818" alt="image" src="https://github.com/user-attachments/assets/5f67c3a1-10db-4b8b-a867-25c70164ca9c" />
+<img width="1434" height="821" alt="image" src="https://github.com/user-attachments/assets/5c2b6bda-1a75-4b45-ac78-cc2650d0d447" />
+<img width="1439" height="812" alt="image" src="https://github.com/user-attachments/assets/958f197f-52a3-4103-9083-e88a36578c76" />
+<img width="1440" height="818" alt="image" src="https://github.com/user-attachments/assets/93b51dce-4645-479a-92d1-a150ef152261" />
+
+
