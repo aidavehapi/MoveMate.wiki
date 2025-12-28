@@ -52,7 +52,7 @@ Besonders hilfreich war die KI beim Einstieg in die technische Umsetzung, da zuv
 Durch die KI-Unterstützung konnte erheblich Zeit eingespart werden, während dennoch ein strukturiertes und nachvollziehbares Ergebnis erzielt wurde.
 
 Eine zentrale Herausforderung bestand darin, präzise und kontextreiche Prompts zu formulieren.  
-Nur durch klare Vorgaben – etwa zur Nutzung von Best Practices, modularer Architektur und Wiederverwendbarkeit – konnte die KI qualitativ hochwertigen Code liefern.
+Nur durch klare Vorgaben, wie bspw. Nutzung von Best Practices, modularer Architektur und Wiederverwendbarkeit konnte die KI qualitativ hochwertigen Code liefern.
 
 
 ## Intensität des KI-Einsatzes
@@ -119,4 +119,12 @@ Die KI-Co-Creation stellte einen wertvollen Beitrag zur Effizienz und Qualität 
 Der größte Mehrwert lag in der Unterstützung bei Strukturierung, Ausformulierung, Reflexion und technischer Umsetzung.
 
 Die Kombination aus menschlicher Entscheidungsfähigkeit und KI-gestützter Unterstützung erwies sich als besonders effektiv für ein agiles, nutzerzentriertes Projekt.  
-KI wurde dabei bewusst als Werkzeug eingesetzt – nicht als Ersatz für Verantwortung, Kreativität oder kritisches Denken.
+KI wurde dabei bewusst als Werkzeug eingesetzt und wirkte wie ein Teamkollege 
+
+## Fazit
+
+Die KI-Co-Creation stellte einen wertvollen Beitrag zur Effizienz und Qualität des Projekts dar.  
+Der größte Mehrwert lag in der Unterstützung bei Strukturierung, Ausformulierung, Reflexion sowie bei der technischen Umsetzung.
+
+Die Kombination aus menschlicher Entscheidungsfähigkeit und KI-gestützter Unterstützung erwies sich als besonders effektiv für ein agiles, nutzerzentriertes Projekt. Die KI wurde dabei bewusst als Werkzeug eingesetzt, wirkte im Arbeitsprozess jedoch wie ein unterstützender Teamkollege:  als kollaborativer Unterstützungspartner, ohne die Verantwortung oder Entscheidungsgewalt des Menschen zu ersetzen.
+
