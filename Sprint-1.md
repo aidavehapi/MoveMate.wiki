@@ -1,16 +1,4 @@
-Begründung aus Anforderungen:
 
-„Artefakte aus mindestens zwei Sprints (Link auf Boards, Protokolle von Reviews und Retrospectives).“ Sprint 1 – Inkrement 1
-
-Sprintziel
-
-Umgesetzte Stories
-
-Review: Was wurde geliefert
-
-Retrospektive: Was lief gut / schlecht
-
-..
 # Sprint 1 – Inkrement 1
 
 ## Sprintziel
@@ -66,6 +54,24 @@ Das Inkrement umfasst:
 Das Demo erlaubt es, zentrale Nutzerinteraktionen realitätsnah auszuführen und den geplanten MVP-Funktionsumfang praktisch zu demonstrieren.
 
 ---
+## Aufwand & Zeiteinsatz
+
+Für das Agile Co-Creation Projekt stand insgesamt ein Zeitbudget von **40 Stunden** zur Verfügung, aufgeteilt auf zwei Sprints.
+
+In **Sprint 1** wurden davon ca. **30 Stunden** investiert.  
+Der Fokus lag auf der konzeptionellen und technischen Basis des Produkts.
+
+Der Aufwand in Sprint 1 umfasste insbesondere:
+
+- Planung und Sprintvorbereitung  
+- Definition und Priorisierung der User Stories  
+- UI/UX-Konzeption und Screen-Design  
+- Umsetzung eines lauffähigen lokalen Demos (Frontend)  
+- Iterative Anpassungen auf Basis eigener Reviews  
+
+Die verbleibenden **10 Stunden** sind für **Sprint 2** vorgesehen und werden für Erweiterungen, Verfeinerungen sowie die Integration weiterer Funktionen (z. B. KI-gestützte Logiken) genutzt.
+
+---
 
 ## Retrospektive
 
@@ -84,21 +90,3 @@ Das Demo erlaubt es, zentrale Nutzerinteraktionen realitätsnah auszuführen und
 
 Die gewonnenen Erkenntnisse fließen in die Planung der folgenden Sprints ein.
 ---
-
-## Aufwand & Zeiteinsatz
-
-Für das Agile Co-Creation Projekt stand insgesamt ein Zeitbudget von **40 Stunden** zur Verfügung, aufgeteilt auf zwei Sprints.
-
-In **Sprint 1** wurden davon ca. **30 Stunden** investiert.  
-Der Fokus lag auf der konzeptionellen und technischen Basis des Produkts.
-
-Der Aufwand in Sprint 1 umfasste insbesondere:
-
-- Planung und Sprintvorbereitung  
-- Definition und Priorisierung der User Stories  
-- UI/UX-Konzeption und Screen-Design  
-- Umsetzung eines lauffähigen lokalen Demos (Frontend)  
-- Iterative Anpassungen auf Basis eigener Reviews  
-
-Die verbleibenden **10 Stunden** sind für **Sprint 2** vorgesehen und werden für Erweiterungen, Verfeinerungen sowie die Integration weiterer Funktionen (z. B. KI-gestützte Logiken) genutzt.
-
