@@ -80,3 +80,7 @@ Mit Abschluss von Sprint 2 wurde das geplante Zeitbudget vollständig ausgeschö
 
 Die gewonnenen Erkenntnisse fließen in zukünftige Planungen ein, insbesondere in eine realistischere Aufwandsschätzung für interaktive und dynamische UI-Komponenten.
 
+Stand Inkrement 2:
+<img width="1437" height="819" alt="image" src="https://github.com/user-attachments/assets/4d80c2f1-2a8c-49f3-89a4-0fe6c67e9f56" />
+<img width="1437" height="818" alt="image" src="https://github.com/user-attachments/assets/2e70c39b-d1c6-42e6-b848-8dbb90461a77" />
+
