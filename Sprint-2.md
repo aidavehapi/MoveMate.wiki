@@ -74,8 +74,9 @@ Mit Abschluss von Sprint 2 wurde das geplante Zeitbudget vollständig ausgeschö
 
 ### Was lief weniger gut / Verbesserungen
 
-- Der Aufwand für kleinere UX-Details wurde erneut leicht unterschätzt  
-- Abhängigkeiten zwischen neuen Funktionen (z. B. Sortierung, Suche, Fortschritt) erforderten zusätzliche Abstimmungen  
-- KI-Funktionen konnten funktional integriert, aber noch nicht vollständig automatisiert umgesetzt werden  
+- Der Aufwand für die Umsetzung der KI-Vorschlagsfunktion in der Checklisten-Seite (Karussell-Darstellung) wurde unterschätzt, insbesondere im Hinblick auf Zustandslogik, Interaktionen und UX-Feinabstimmung.  
+- Abhängigkeiten zwischen neuen Funktionen (z. B. Sortierung, Suche und Fortschrittsanzeige) erforderten zusätzliche Abstimmungen.  
+- Die Integration von KI-nahen Funktionen zeigte, dass scheinbar einfache UI-Elemente einen höheren Implementierungs- und Abstimmungsaufwand verursachen können als zunächst angenommen.  
 
-Die gewonnenen Erkenntnisse bestätigen den Nutzen eines inkrementellen Vorgehens zur schrittweisen Weiterentwicklung komplexer Funktionen.
+Die gewonnenen Erkenntnisse fließen in zukünftige Planungen ein, insbesondere in eine realistischere Aufwandsschätzung für interaktive und dynamische UI-Komponenten.
+
