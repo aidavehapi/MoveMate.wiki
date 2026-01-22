@@ -18,7 +18,7 @@ In Inkrement 2 wurden folgende User Stories umgesetzt:
 - **US-18 – Timeline / Meilensteine auf der Startseite**
 - **US-19 – Suche innerhalb der Checkliste**
 
-### Begründung der Auswahl
+### Begründung der Auswahl:
 
 Die Auswahl der User Stories für Inkrement 2 erfolgte gezielt auf Basis des Review-Feedbacks aus Sprint 1 sowie der weiteren Priorisierung im Product Backlog:
 
