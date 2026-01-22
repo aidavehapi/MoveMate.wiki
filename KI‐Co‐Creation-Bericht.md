@@ -102,6 +102,8 @@ Die KI hatte keine Entscheidungs- oder Steuerungsfunktion, sondern unterstützte
 
 ## Reflexion der Grenzen von KI
 
+## Reflexion der Grenzen von KI
+
 Die Nutzung von KI zeigte klare Grenzen:
 
 - KI versteht den Projektkontext nur so gut wie er beschrieben wird
@@ -112,6 +114,12 @@ Die Nutzung von KI zeigte klare Grenzen:
 
 KI kann Code generieren und Vorschläge machen, ersetzt jedoch keine konzeptionellen oder architektonischen Entscheidungen.
 
+**Ergänzend zeigte sich**, dass die von der KI generierten Vorschläge häufig sehr strukturiert und überzeugend wirkten. 
+Dies birgt die Gefahr, KI-Antworten unbewusst als objektiv oder besonders valide wahrzunehmen. 
+Gleichzeitig führte die hohe Verfügbarkeit schneller Lösungsvorschläge zu einer deutlichen Effizienzsteigerung, senkte jedoch stellenweise die kognitive Hürde bei der Problembearbeitung. 
+Dadurch bestand insbesondere in frühen Projektphasen das Risiko, alternative Denkansätze weniger intensiv zu verfolgen oder Entscheidungswege zu verkürzen. 
+Ein bewusster, reflektierter Umgang mit den KI-Vorschlägen war daher notwendig, um eigenständiges Denken und fundierte menschliche Entscheidungen sicherzustellen.
+
 
 ## Fazit
 
@@ -119,12 +127,6 @@ Die KI-Co-Creation stellte einen wertvollen Beitrag zur Effizienz und Qualität 
 Der größte Mehrwert lag in der Unterstützung bei Strukturierung, Ausformulierung, Reflexion und technischer Umsetzung.
 
 Die Kombination aus menschlicher Entscheidungsfähigkeit und KI-gestützter Unterstützung erwies sich als besonders effektiv für ein agiles, nutzerzentriertes Projekt.  
-KI wurde dabei bewusst als Werkzeug eingesetzt und wirkte wie ein Teamkollege 
+KI wurde dabei bewusst als Werkzeug eingesetzt und wirkte mehr wie ein Teamkollege. 
 
-## Fazit
-
-Die KI-Co-Creation stellte einen wertvollen Beitrag zur Effizienz und Qualität des Projekts dar.  
-Der größte Mehrwert lag in der Unterstützung bei Strukturierung, Ausformulierung, Reflexion sowie bei der technischen Umsetzung.
-
-Die Kombination aus menschlicher Entscheidungsfähigkeit und KI-gestützter Unterstützung erwies sich als besonders effektiv für ein agiles, nutzerzentriertes Projekt. Die KI wurde dabei bewusst als Werkzeug eingesetzt, wirkte im Arbeitsprozess jedoch wie ein unterstützender Teamkollege:  als kollaborativer Unterstützungspartner, ohne die Verantwortung oder Entscheidungsgewalt des Menschen zu ersetzen.
 
